@@ -1,4 +1,4 @@
-Total canales: 3749 canales
+Total canales: 3748 canales
 ========================================
 1+1 International  [1+1 International]
 24 Horas  [24 Horas]
@@ -547,7 +547,7 @@ Beyond Belief: Fact or Fiction  [611f85396abc84000738417b]
 Inazuma Eleven  [612375086abc84000738fc03]
 Teen Mom  [6127e12ed140e900077e7b6f]
 Pluto TV Horror  [612cda102f5f18000705e0bf]
-Pluto TV Crackling  Fireplace  [612ce23f51cce000078eeed5]
+Pluto TV Fireplace  [612ce23f51cce000078eeed5]
 Pluto TV Paranormal  [612ce5214bb5790007ad3016]
 Y'a que la vérité qui compte  [612e044c970e6f00083bcf3b]
 Pluto TV Christmas  [612e05b885183d0007958101]
@@ -2935,7 +2935,6 @@ Universal Action  [6aeb2361201a26e8b11dae9e]
 The Lone Ranger  [6aeb236892aa8f3b1f1bfdd9]
 Paola Minerva  [6af41da8bef31762f36993bf]
 Paw Patrol Holiday Fireplace  [6afb376f5db95e3dacdebad9]
-Pluto TV Festive Fireplace  [6b041907bc7fd34dead49c4e]
 Pluto TV Mystery Drama  [6b04d1bfbd09e527332ff91c]
 70 años  [70 años]
 7teleValencia  [7teleValencia]
