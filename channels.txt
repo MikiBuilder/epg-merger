@@ -1,4 +1,4 @@
-Total canales: 3749 canales
+Total canales: 3750 canales
 ========================================
 1+1 International  [1+1 International]
 24 Horas  [24 Horas]
@@ -3582,6 +3582,7 @@ PT | Sporting TV  [PT | Sporting TV HD]
 PT | TRACE Urban  [PT | TRACE Urban HD]
 PTV Córdoba  [PTV Córdoba]
 PTV Granada  [PTV Granada]
+PTV Linares  [PTV Linares]
 PTV Málaga  [PTV Málaga]
 PTV Sevilla  [PTV Sevilla]
 Pelis Top (Rakuten TV)  [Pelis Top (Rakuten TV)]
