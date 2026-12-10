@@ -1,4 +1,4 @@
-Total canales: 3755 canales
+Total canales: 3760 canales
 ========================================
 1+1 International  [1+1 International]
 24 Horas  [24 Horas]
@@ -2933,6 +2933,11 @@ Little House on the Prairie  [6aeb23543c78e938a844472a]
 Universal Crime  [6aeb235c505ec141429edae4]
 Universal Action  [6aeb2361201a26e8b11dae9e]
 The Lone Ranger  [6aeb236892aa8f3b1f1bfdd9]
+FBI Files  [6aeb65de887970b5077e2196]
+World’s Most Evil Killers  [6aeb66ec8b949dfc56d2e574]
+Untold Stories of the ER  [6aeb6861a0c7adad77b5fa63]
+Dr. G: Medical Examiner  [6aeb692ff2095818bac4db50]
+Highway to Heaven  [6aeb69ece2d1f544c5f08906]
 Paola Minerva  [6af41da8bef31762f36993bf]
 Paw Patrol Holiday Fireplace  [6afb376f5db95e3dacdebad9]
 The Bold and the Beautiful  [6afc5b61a4021a92c752e250]
