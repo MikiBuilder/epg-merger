@@ -1,4 +1,4 @@
-Total canales: 3778 canales
+Total canales: 3777 canales
 ========================================
 1+1 International  [1+1 International]
 24 Horas  [24 Horas]
@@ -2895,7 +2895,6 @@ Temptation Island USA  [6ac3600dde3a888e5ac2a5fe]
 Temptation Island USA  [6ac36077c3565bfc323e6fcb]
 See It Now Studios True Crime  [6ac5067030fb504db0658842]
 BET Drama Hits  [6ad12962e6621e77d3b88502]
-UFC 335  [6ad12ef43c78e938a8b344a1]
 Bizarre Foods with Andrew Zimmern  [6ad79d62a4021a92c79545a6]
 Crime Scenes  [6ad79f775db95e3dac2ae44c]
 Extreme Expeditions  [6ad7a07e13fe741bc260bfe0]
