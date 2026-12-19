@@ -1,4 +1,4 @@
-Total canales: 3797 canales
+Total canales: 3801 canales
 ========================================
 1+1 International  [1+1 International]
 24 Horas  [24 Horas]
@@ -2858,6 +2858,7 @@ FLS: Free Live Sports  [6a9741eb6d62a56d3b0df487]
 BBC Earth  [6a9a89f6ff94431f8bb895d4]
 Little House on the Prairie  [6a9a8f1390639e3b19f85966]
 Rebelde  [6a9a8fbd8cc64f2b2b40c83c]
+DMAX  [6a9a94817b2b887bbcb7b79a]
 Cenando con Pablo  [6a9fc2af17c0d8c7a37697d0]
 Pluto TV Recent Releases  [6aa043fe0c9f5239c2c508c2]
 Private Eyes  [6aa1c48cf5f14c2045c43776]
@@ -2966,6 +2967,9 @@ Weeds & Nurse Jackie  [6afc7b4b5db95e3dace4712e]
 Paranormal Chronicles  [6afd830aaae217e856e84643]
 Pluto TV Festive Fireplace  [6b041907bc7fd34dead49c4e]
 Pluto TV Mystery Drama  [6b04d1bfbd09e527332ff91c]
+Tele 5  [6b083805edfa1ae713a664d9]
+TLC  [6b08381d28e76fad5af32671]
+HGTV  [6b08383c28dc3e615215f16e]
 Ex on the Beach Danmark  [6b084e9113715d850c8d80e1]
 Grænseløst forelsket  [6b084ed7b59d56a6bb8131e1]
 Over Atlanten  [6b084f0bed0903c8f722422c]
