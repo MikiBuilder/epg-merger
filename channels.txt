@@ -1,4 +1,4 @@
-Total canales: 3801 canales
+Total canales: 3802 canales
 ========================================
 1+1 International  [1+1 International]
 24 Horas  [24 Horas]
@@ -3105,6 +3105,7 @@ DAZN LaLiga  [DAZN LaLiga HD]
 DAZN MotoGP  [DAZN MotoGP]
 DAZN National League  [DAZN National League]
 DAZN National League 10  [DAZN National League 10]
+DAZN National League 11  [DAZN National League 11]
 DAZN National League 2  [DAZN National League 2]
 DAZN National League 3  [DAZN National League 3]
 DAZN National League 4  [DAZN National League 4]
