@@ -1,4 +1,4 @@
-Total canales: 3802 canales
+Total canales: 3801 canales
 ========================================
 1+1 International  [1+1 International]
 24 Horas  [24 Horas]
@@ -3092,7 +3092,6 @@ DAZN 4  [DAZN 4 HD]
 DAZN Baloncesto  [DAZN Baloncesto]
 DAZN Baloncesto 2  [DAZN Baloncesto 2]
 DAZN Baloncesto 3  [DAZN Baloncesto 3]
-DAZN Bundesliga  [DAZN Bundesliga]
 DAZN F1  [DAZN F1 HD]
 DAZN LALIGA EA SPORTS  [DAZN LALIGA EA SPORTS]
 DAZN LALIGA EA SPORTS 2  [DAZN LALIGA EA SPORTS 2]
