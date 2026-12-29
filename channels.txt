@@ -1,4 +1,4 @@
-Total canales: 3816 canales
+Total canales: 3814 canales
 ========================================
 1+1 International  [1+1 International]
 24 Horas  [24 Horas]
@@ -3300,7 +3300,6 @@ Rally.TV FAST+  [ES51000017V]
 Runtime Christmas  [ES700004C8]
 Yu-Gi-Oh!  [ES7000056Z]
 ELEVN  [ES700006IP]
-Space Live  [ES7000088K]
 Los asesinatos de Midsomer  [ES80000246]
 Mr Bean Animated  [ES900001SH]
 Todo Pasión  [ES900002ZD]
@@ -3357,7 +3356,6 @@ Pitufo TV  [ESBD130000205]
 Corazón  [ESBD1300003VN]
 Azteca Internacional  [ESBD1300004IG]
 Royalworld - Nobleza y Dinastias  [ESBD1400003QN]
-CNN Headlines International  [ESBD190000137]
 Vevo Retro  [ESBD230000289]
 Rabbids : La invasion  [ESBD2300003S5]
 Sol Música  [ESBD2300004Y7]
